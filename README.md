@@ -37,4 +37,4 @@ A fully-featured first-person sniper game inspired by Sniper 3D mobile, built wi
 - v1.0.0 - Initial release with full game loop
 
 ## Credits
-Created by Prince000101
+Created by princewithwifi

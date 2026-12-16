@@ -5,7 +5,7 @@
 1. **Clone the project:**
    ```bash
    cd ~/Desktop
-   git clone https://github.com/Prince000101/sniper3d-linux.git
+   git clone https://github.com/princewithwifi/sniper3d-linux.git
    cd sniper_3d_linux
    ```
 
@@ -144,5 +144,5 @@ var lifetime = 3.0
 ---
 
 ## 👤 Author
-**Prince000101**  
+**princewithwifi**  
 Email: kumar.prince7428@gmail.com
